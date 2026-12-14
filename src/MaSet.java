@@ -22,7 +22,7 @@ public class MaSet<E> implements Set<E> {
         }else return false;
          }
     @Override public void clear() { map.clear(); }
-    @Override public Iterator<E> iterator() { return map.keySet().iterator(); }//มึงทำอาราย
+    @Override public Iterator<E> iterator() { return map.keySet().iterator(); }
 
     @Override public boolean containsAll(Collection<?> c) {
         for ( Object x : c) {
@@ -62,7 +62,6 @@ public class MaSet<E> implements Set<E> {
         return changed;
     }
 
-    // อาจารย์บอกว่าตัวที่ไม่ได้พูดถึง คืนค่า default ได้
     @Override public Object[] toArray() { return null; }
     @Override public <T> T[] toArray(T[] a) { return null; }
 }
